@@ -21,6 +21,7 @@ htmlcov/
 
 # Environment
 .env
+instruction.md
 
 # OS
 Thumbs.db
